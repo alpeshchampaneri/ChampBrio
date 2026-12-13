@@ -1,11 +1,11 @@
 {
-    "name": "Kids Learning App",
-    "short_name": "Kids Learning App",
+    "name": "ChampBrio",
+    "short_name": "ChampBrio",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#161A25",
     "theme_color": "#161A25",
-    "description": "Kids Learning App for learning A-Z alphabets, 1-10 numbers, phonics, spelling, and educational memory games.",
+    "description": "ChampBrio — Preschool ABC tracing, 1-20 numbers & counting math, coloring book, phonics, spelling, and educational games for kids.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

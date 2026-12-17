@@ -3,13 +3,14 @@ const MANIFEST = 'flutter-app-manifest';
 const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
-const RESOURCES = {"flutter_bootstrap.js": "b1e2c2f3e7c4c61c9e8b98123dff6403",
-"version.json": "aad8400597ff95f0ad79cafa9a877187",
-"index.html": "a10cbfc5ed035e1d7183c14dd3a6847f",
-"/": "a10cbfc5ed035e1d7183c14dd3a6847f",
+const RESOURCES = {"flutter_bootstrap.js": "56cd2054457b57854b9da6cfe646ad68",
+"version.json": "6cde35c3e0999db5af0aaee9b087af9c",
+"index.html": "7c9952e3c87f38edecda6ed649d31bcd",
+"/": "7c9952e3c87f38edecda6ed649d31bcd",
 "privacy-policy.html": "426a1af06cbc8d9d5b4b7c01e4e7ca75",
-"main.dart.js": "96038928fed8267cfb4ffd34e69c5ac2",
+"main.dart.js": "8c158070d3f85adc0007ee7d5e995d9f",
 "flutter.js": "24bc71911b75b5f8135c949e27a2984e",
+"app-ads.txt": "e9199bca084df72acedf9e3de766d313",
 "favicon1.png": "5dcef449791fa27946b3d35ad8803796",
 "favicon.png": "de426094a45eac62dcb4d03d6a224a14",
 "icons/Icon-192.png": "ac9a721a12bbc803b44f645561ecb1e1",
